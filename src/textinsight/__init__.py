@@ -1,0 +1,83 @@
+"""TextInsight Pro core text analytics package."""
+
+from textinsight.analyzer import analyze_text, compare_documents
+from textinsight.authentication import load_auth_config, verify_credentials
+from textinsight.config import (
+    APP_NAME,
+    APP_TAGLINE,
+    APP_VERSION,
+    list_sample_datasets,
+    load_settings,
+)
+from textinsight.preprocessing import (
+    STOPWORDS,
+    TextValidationError,
+    decode_text_bytes,
+    get_preprocessing_summary,
+    normalize_whitespace,
+    read_text_file,
+    tokenize_words,
+    validate_text,
+)
+from textinsight.report_generator import (
+    generate_csv_report,
+    generate_json_report,
+    generate_report,
+    save_report_to_file,
+)
+from textinsight.statistics import (
+    calculate_average_word_length,
+    calculate_lexical_diversity,
+    count_characters,
+    count_paragraphs,
+    count_sentences,
+    count_unique_words,
+    count_words,
+    estimate_reading_time,
+    get_character_distribution,
+    get_longest_and_shortest_words,
+    get_paragraph_stats,
+    get_sentence_length_distribution,
+    get_top_words,
+    get_word_frequency_records,
+    get_word_length_distribution,
+)
+
+__all__ = [
+    "APP_NAME",
+    "APP_TAGLINE",
+    "APP_VERSION",
+    "STOPWORDS",
+    "TextValidationError",
+    "analyze_text",
+    "calculate_average_word_length",
+    "calculate_lexical_diversity",
+    "compare_documents",
+    "count_characters",
+    "count_paragraphs",
+    "count_sentences",
+    "count_unique_words",
+    "count_words",
+    "decode_text_bytes",
+    "estimate_reading_time",
+    "generate_csv_report",
+    "generate_json_report",
+    "generate_report",
+    "get_character_distribution",
+    "get_longest_and_shortest_words",
+    "get_paragraph_stats",
+    "get_preprocessing_summary",
+    "get_sentence_length_distribution",
+    "get_top_words",
+    "get_word_frequency_records",
+    "get_word_length_distribution",
+    "list_sample_datasets",
+    "load_auth_config",
+    "load_settings",
+    "normalize_whitespace",
+    "read_text_file",
+    "save_report_to_file",
+    "tokenize_words",
+    "validate_text",
+    "verify_credentials",
+]
